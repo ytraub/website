@@ -2,3 +2,29 @@ baseURL = 'https://example.org/'
 locale = 'en-us'
 title = 'My New Hugo Project'
 theme = 'mindfactory'
+
+[menus]
+[[menus.main]]
+name = "Verein JuFoTec"
+url = "https://jufotec.ch/"
+weight = 10
+
+[[menus.main]]
+name = "Sponsoring"
+url = "https://jufotec.ch/sponsoring/"
+weight = 20
+
+[[menus.main]]
+name = "Team mindfactory"
+url = "https://jufotec.ch/teammindfactory/"
+weight = 30
+
+[[menus.main]]
+name = "WRO"
+url = "https://worldrobotolympiad.ch"
+weight = 40
+
+[module]
+[module.hugoVersion]
+extended = false
+min = '0.146.0'

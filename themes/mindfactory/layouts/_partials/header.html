@@ -1,2 +1,10 @@
-<h1>{{ site.Title }}</h1>
-{{ partial "menu.html" (dict "menuID" "main" "page" .) }}
+<!-- <h1>{{ site.Title }}</h1>
+{{ partial "menu.html" (dict "menuID" "main" "page" .) }} -->
+
+<div class="header-content">
+    <div class="logo-container">
+        <img class="logo" src="/static/img/logo.png" alt="mindfactory">
+    </div>
+
+    {{ partial "menu.html" (dict "menuID" "main" "page" .) }}
+</div>

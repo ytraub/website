@@ -3,12 +3,14 @@
 <head>
   {{ partial "head.html" . }}
 </head>
-<body>
+<body class="light">
   <header>
     {{ partial "header.html" . }}
   </header>
   <main>
-    {{ block "main" . }}{{ end }}
+    <div class="main-content">
+      {{ block "main" . }}{{ end }}
+    </div>
   </main>
   <footer>
     {{ partial "footer.html" . }}
