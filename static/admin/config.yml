@@ -1,4 +1,3 @@
-
 # GitHub connection
 backend:
   name: github
@@ -11,15 +10,45 @@ public_folder: /images
 
 # Content collections
 collections:
+  - name: teammembers
+    label: Team Members
+    folder: content/teammembers
+    path: "{{slug}}/index"
+    create: true
+    delete: true
+    media_folder: ""
+    public_folder: ""
+
+    fields:
+      - name: name
+        label: Name
+        widget: string
+
+      - name: status
+        label: Status
+        widget: string
+
+      - name: description
+        label: Description
+        widget: markdown
+
+      - name: image
+        label: Image
+        widget: image
+
+      - name: visible
+        label: Visible
+        widget: boolean
+        default: true
 
   - name: posts
     label: Blog Posts
     label_singular: Blog Post
     folder: content/posts
-    path: '{{slug}}/index'
+    path: "{{slug}}/index"
     create: true
-    media_folder: ''
-    public_folder: ''
+    media_folder: ""
+    public_folder: ""
 
     fields:
       - name: title
