@@ -42,6 +42,35 @@ collections:
         widget: boolean
         default: true
 
+  - name: teammembers_index
+    label: Team Members Landing Page
+    files:
+      - name: index
+        label: Team Members Overview
+        file: content/teammembers/_index.md
+        fields:
+          - name: title
+            label: Page Title
+            widget: string
+
+          - name: description
+            label: Description
+            widget: text
+
+          - name: seo_title
+            label: SEO Title
+            widget: string
+            required: false
+
+          - name: seo_description
+            label: SEO Description
+            widget: text
+            required: false
+
+          - name: body
+            label: Content
+            widget: markdown
+
   - name: posts
     label: Blog Posts
     label_singular: Blog Post

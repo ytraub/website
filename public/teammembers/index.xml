@@ -11,5 +11,19 @@
 		
 		
 			<atom:link href="http://localhost:1313/teammembers/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>http://localhost:1313/teammembers/684331e8ec66/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/teammembers/684331e8ec66/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/teammembers/b336579a4603/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/teammembers/b336579a4603/</guid>
+				<description></description>
+			</item>
 	</channel>
 </rss>
