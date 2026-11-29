@@ -14,6 +14,7 @@ collections:
     label: Team Members
     folder: content/teammembers
     path: "{{slug}}/index"
+    identifier_field: name
     create: true
     delete: true
     media_folder: ""
