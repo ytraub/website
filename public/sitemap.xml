@@ -4,20 +4,16 @@
   <url>
     <loc>http://localhost:1313/teammembers/684331e8ec66/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/blue/</loc>
+    <loc>http://localhost:1313/teammembers/b336579a4603/</loc>
+  </url><url>
+    <loc>http://localhost:1313/teammembers/</loc>
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
-  </url><url>
-    <loc>http://localhost:1313/tags/green/</loc>
   </url><url>
     <loc>http://localhost:1313/</loc>
   </url><url>
     <loc>http://localhost:1313/posts/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/red/</loc>
-  </url><url>
     <loc>http://localhost:1313/tags/</loc>
-  </url><url>
-    <loc>http://localhost:1313/teammembers/</loc>
   </url>
 </urlset>
