@@ -77,8 +77,18 @@ a:not(.header-link):hover {
 
 /* </Chat made this> */
 
-h1 {
+h1,
+h2 {
   font-family: "Roboto Mono", monospace;
+}
+
+h1 {
+  font-size: 8rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 3rem;
   font-weight: 700;
 }
 

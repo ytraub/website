@@ -3,7 +3,10 @@
 
 <div class="header-content">
     <div class="logo-container">
-        <img class="logo" src="/static/img/logo.png" alt="mindfactory">
+        {{ with resources.Get "img/logo-no-bg.png" }}
+        <img class="logo" src="{{ .RelPermalink }}" alt="mindfactory logo">
+        {{ end }}
+
     </div>
 
     {{ partial "menu.html" (dict "menuID" "main" "page" .) }}
