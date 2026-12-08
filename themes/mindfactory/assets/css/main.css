@@ -1,19 +1,23 @@
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
 
-:root .dark {
+:root {
+  color-scheme: light;
+
+  --primary-color: #c32525;
+  --subtle-color: #adaaa8;
+
+  --background-color: #f5efe6;
+  --text-color: #000000;
+}
+
+:root.dark {
+  color-scheme: dark;
+
   --primary-color: #f04c4c;
   --subtle-color: #8a837d;
 
   --background-color: #1f1b18;
   --text-color: #f5efe6;
-}
-
-:root .light {
-  --primary-color: #c32525;
-  --subtle-color: #adaaa8;
-
-  --background-color: #F5EFE6;
-  --text-color: #000000;
 }
 
 * {
