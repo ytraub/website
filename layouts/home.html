@@ -1,14 +1,10 @@
 {{ define "main" }}
-
-<div class="homepage">
-
-    <section class="hero">
-        <h1>Welcome to my website</h1>
-        <p>My custom homepage design.</p>
+  Hellllo
+  {{ .Content }}
+  {{ range site.RegularPages }}
+    <section>
+      <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+      {{ .Summary }}
     </section>
-
-
-
-</div>
-
+  {{ end }}
 {{ end }}

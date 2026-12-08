@@ -14,10 +14,10 @@
 {{- end }}
 {{- end }}
 
-{{- if .IsHome }}
-{{- with resources.Get "css/homepage.css" }}
+{{- if eq .Kind "home" }}
+{{- with resources.Get "css/home.css" }}
 {{- $opts := dict
-"minify" (cond hugo.IsDevelopment false true)
+"minify" (not hugo.IsDevelopment)
 "sourceMap" (cond hugo.IsDevelopment "linked" "none")
 }}
 {{- with . | css.Build $opts }}
