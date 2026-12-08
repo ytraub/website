@@ -54,3 +54,43 @@
     align-items: center;
     gap: 4rem;
 }
+
+.content-section {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+}
+
+.member-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 2rem;
+
+    height: 20rem;
+}
+
+.member-image {
+    height: 60%;
+}
+
+.member-image img {
+    border-radius: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.member-text {
+    text-align: center;
+}
+
+.member-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}

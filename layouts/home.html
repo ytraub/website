@@ -10,14 +10,50 @@
 </div>
 
 <div class="content">
-  <section class="team">
-    <div class="section-text">
+  <section class="content-section">
+    <div class="section-header">
       <h2>Team</h2>
       <p>the big family :D</p>
     </div>
+
+    <div class="section-body member-cards">
+      <div class="member-card">
+        <div class="member-image">
+          {{ with resources.Get "img/member.jpg" }}
+          <img src="{{ .RelPermalink }}" alt="member image">
+          {{ end }}
+        </div>
+        <div class="member-text">
+          <h3>Member Name</h3>
+          <p>Teammitglied</p>
+        </div>
+      </div>
+      <div class="member-card">
+        <div class="member-image">
+          {{ with resources.Get "img/member.jpg" }}
+          <img src="{{ .RelPermalink }}" alt="member image">
+          {{ end }}
+        </div>
+        <div class="member-text">
+          <h3>Member Name</h3>
+          <p>Teammitglied</p>
+        </div>
+      </div>
+      <div class="member-card">
+        <div class="member-image">
+          {{ with resources.Get "img/member.jpg" }}
+          <img src="{{ .RelPermalink }}" alt="member image">
+          {{ end }}
+        </div>
+        <div class="member-text">
+          <h3>Member Name</h3>
+          <p>Teammitglied</p>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section class="team">
+  <section class="content-section">
     <div class="section-text">
       <h2>team</h2>
       <p>the big family :D</p>
