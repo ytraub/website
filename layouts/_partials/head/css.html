@@ -14,7 +14,6 @@
 {{- end }}
 {{- end }}
 
-{{- if eq .Kind "home" }}
 {{- with resources.Get "css/home.css" }}
 {{- $opts := dict
 "minify" (not hugo.IsDevelopment)
@@ -26,7 +25,6 @@
 {{- else }}
 {{- with . | fingerprint }}
 <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
-{{- end }}
 {{- end }}
 {{- end }}
 {{- end }}

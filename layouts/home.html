@@ -1,10 +1,17 @@
 {{ define "main" }}
-  Hellllo
-  {{ .Content }}
-  {{ range site.RegularPages }}
-    <section>
-      <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
-      {{ .Summary }}
-    </section>
-  {{ end }}
+
+<div class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-text">
+    <h1>Team mindfactory</h1>
+    <p>Here we need a very interseting subtitle i think</p>
+  </div>
+</div>
+
+<section class="content">
+  ...
+</section>
+
+
 {{ end }}
