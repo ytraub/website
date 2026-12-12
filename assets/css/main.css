@@ -9,7 +9,9 @@
   --subtle-color: #adaaa8;
 
   --background-color: #f5efe6;
+  --background-color-alt: #1f1b18;
   --text-color: #000000;
+  --text-color-alt: #f5efe6;
 }
 
 :root.dark {
@@ -19,7 +21,9 @@
   --subtle-color: #8a837d;
 
   --background-color: #1f1b18;
+  --background-color-alt: #f5efe6;
   --text-color: #f5efe6;
+  --text-color-alt: #000000;
 }
 
 * {
