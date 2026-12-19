@@ -161,6 +161,10 @@
     animation: sponsor-scroll 25s linear infinite;
 }
 
+.sponsor-track:hover {
+    animation-play-state: paused;
+}
+
 .sponsor-item {
     width: 180px;
     height: 60px;
@@ -191,4 +195,3 @@
         transform: translateX(-25%);
     }
 }
-
