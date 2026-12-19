@@ -1,19 +1,16 @@
 <div class="member-card">
     <div class="member-image">
-        {{ with resources.Get "img/member.jpg" }}
-        <img src="{{ .RelPermalink }}" alt="member image">
+        {{ with .Resources.GetMatch .Params.image }}
+            <img src="{{ .RelPermalink }}" alt="{{ $.Params.name }}">
         {{ end }}
     </div>
 
     <div class="member-text">
-        <h3>Yaron Traub</h3>
-        <p>Coach</p>
+        <h3>{{ .Params.name }}</h3>
+        <p>{{ .Params.status }}</p>
     </div>
 
     <div class="member-description">
-        <p>
-            Ich studiere Informatik an der ETH. Ich interessiere mich für Informatik, Technik, Lego, Robotik und
-            Wissenschaft. Mit diesen Dingen beschäftige ich mich meistens auch in meiner Freizeit.
-        </p>
+        {{ .Params.description | markdownify }}
     </div>
 </div>

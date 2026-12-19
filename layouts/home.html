@@ -17,32 +17,31 @@
         <p>the big family :D</p>
       </div>
       <div class="section-body member-cards">
+        {{ range where (where site.RegularPages "Section" "teammembers") ".Params.visible" true }}
         {{ partial "member-card.html" . }}
-        {{ partial "member-card.html" . }}
-        {{ partial "member-card.html" . }}
-        {{ partial "member-card.html" . }}
+        {{ end }}
       </div>
-  </div>
-  </section>
+    </section>
 
-  <section class="content-section">
-    <div class="section-text">
-      <h2>FLL</h2>
-      <p>Die Kategorien kurz erklärt</p>
-    </div>
-  </section>
-
-  <div class="sponsor-bar">
-    <div class="sponsor-track">
-      {{ $sponsors := resources.Match "img/sponsors/*" }}
-
-      {{ range seq 0 3 }}
-      {{ range $sponsors }}
-      <div class="sponsor-item">
-        <img src="{{ .RelPermalink }}" alt="{{ .Name }}">
+    <section class="content-section">
+      <div class="section-text">
+        <h2>FLL</h2>
+        <p>Die Kategorien kurz erklärt</p>
       </div>
-      {{ end }}
-      {{ end }}
+    </section>
+
+    <div class="sponsor-bar">
+      <div class="sponsor-track">
+        {{ $sponsors := resources.Match "img/sponsors/*" }}
+
+        {{ range seq 0 3 }}
+        {{ range $sponsors }}
+        <div class="sponsor-item">
+          <img src="{{ .RelPermalink }}" alt="{{ .Name }}">
+        </div>
+        {{ end }}
+        {{ end }}
+      </div>
     </div>
   </div>
 </div>

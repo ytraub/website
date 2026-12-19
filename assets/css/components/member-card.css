@@ -1,10 +1,19 @@
+.member-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+    justify-items: center;
+}
+
 .member-card {
     position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 2rem;
+    gap: 1rem;
     padding: 1rem;
+    width: 100%;
+    max-width: 18rem;
     height: 18rem;
     overflow: hidden;
     cursor: pointer;
@@ -13,7 +22,9 @@
 .member-image {
     position: relative;
     width: 100%;
+    max-width: 12rem;
     aspect-ratio: 1 / 1;
+    flex-shrink: 0;
 }
 
 .member-image img {
@@ -52,4 +63,18 @@
 
 .member-card:hover .member-description {
     opacity: 1;
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+    .member-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    .member-cards {
+        grid-template-columns: 1fr;
+    }
 }
