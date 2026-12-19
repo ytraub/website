@@ -42,39 +42,4 @@ collections:
         widget: boolean
         default: true
 
-  - name: posts
-    label: Blog Posts
-    label_singular: Blog Post
-    folder: content/posts
-    path: "{{slug}}/index"
-    create: true
-    media_folder: ""
-    public_folder: ""
-
-    fields:
-      - name: title
-        label: Title
-        widget: string
-
-      - name: date
-        label: Publication Date
-        widget: datetime
-
-      - name: description
-        label: Description
-        widget: text
-        required: false
-
-      - name: draft
-        label: Draft
-        widget: boolean
-        default: true
-
-      - name: tags
-        label: Tags
-        widget: list
-        required: false
-
-      - name: body
-        label: Content
-        widget: markdown
+  
