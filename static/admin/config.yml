@@ -34,7 +34,7 @@ collections:
 
       - name: description
         label: Description
-        widget: markdown
+        widget: text
 
       - name: image
         label: Image
