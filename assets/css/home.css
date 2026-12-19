@@ -86,10 +86,16 @@
 }
 
 .member-cards {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 100%;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+
     gap: 2rem;
 }
+
 
 .sponsor-bar {
     background-color: var(--primary-color);
