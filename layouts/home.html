@@ -16,84 +16,36 @@
         <h2>Team</h2>
         <p>the big family :D</p>
       </div>
-
       <div class="section-body member-cards">
-        <div class="member-card">
-          <div class="member-image">
-            {{ with resources.Get "img/member.jpg" }}
-            <img src="{{ .RelPermalink }}" alt="member image">
-            {{ end }}
-          </div>
-
-          <div class="member-text">
-            <h3>Yaron Traub</h3>
-            <p>Coach</p>
-          </div>
-
-          <div class="member-description">
-            <p>
-              Ich studiere Informatik an der ETH. Ich interessiere mich für Informatik, Technik, Lego, Robotik und
-              Wissenschaft. Mit diesen Dingen beschäftige ich mich meistens auch in meiner Freizeit.
-            </p>
-          </div>
-        </div>
-        <div class="member-card">
-          <div class="member-image">
-            {{ with resources.Get "img/member.jpg" }}
-            <img src="{{ .RelPermalink }}" alt="member image">
-            {{ end }}
-          </div>
-          <div class="member-text">
-            <h3>Member Name</h3>
-            <p>Teammitglied</p>
-          </div>
-        </div>
-        <div class="member-card">
-          <div class="member-image">
-            {{ with resources.Get "img/member.jpg" }}
-            <img src="{{ .RelPermalink }}" alt="member image">
-            {{ end }}
-          </div>
-          <div class="member-text">
-            <h3>Member Name</h3>
-            <p>Teammitglied</p>
-          </div>
-        </div>
-        <div class="member-card">
-          <div class="member-image">
-            {{ with resources.Get "img/member.jpg" }}
-            <img src="{{ .RelPermalink }}" alt="member image">
-            {{ end }}
-          </div>
-          <div class="member-text">
-            <h3>Member Name</h3>
-            <p>Teammitglied</p>
-          </div>
-        </div>
+        {{ partial "member-card.html" . }}
+        {{ partial "member-card.html" . }}
+        {{ partial "member-card.html" . }}
+        {{ partial "member-card.html" . }}
       </div>
-    </section>
+  </div>
+  </section>
 
-    <section class="content-section">
-      <div class="section-text">
-        <h2>FLL</h2>
-        <p>Die Kategorien kurz erklärt</p>
+  <section class="content-section">
+    <div class="section-text">
+      <h2>FLL</h2>
+      <p>Die Kategorien kurz erklärt</p>
+    </div>
+  </section>
+
+  <div class="sponsor-bar">
+    <div class="sponsor-track">
+      {{ $sponsors := resources.Match "img/sponsors/*" }}
+
+      {{ range seq 0 3 }}
+      {{ range $sponsors }}
+      <div class="sponsor-item">
+        <img src="{{ .RelPermalink }}" alt="{{ .Name }}">
       </div>
-    </section>
-
-    <div class="sponsor-bar">
-      <div class="sponsor-track">
-        {{ $sponsors := resources.Match "img/sponsors/*" }}
-
-        {{ range seq 0 3 }}
-        {{ range $sponsors }}
-        <div class="sponsor-item">
-          <img src="{{ .RelPermalink }}" alt="{{ .Name }}">
-        </div>
-        {{ end }}
-        {{ end }}
-      </div>
+      {{ end }}
+      {{ end }}
     </div>
   </div>
+</div>
 
 
 </div>
