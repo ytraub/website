@@ -59,7 +59,8 @@ a:not(.header-link):hover {
 
 h1,
 h2,
-h3 {
+h3,
+button {
   font-family: "Roboto Mono", monospace;
 }
 
@@ -81,6 +82,27 @@ h3 {
 main {
   z-index: 1;
 }
+
+button {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+
+  padding: 0.5rem;
+  border-radius: 99px;
+  border: 2px solid var(--primary-color);
+
+  background: var(--primary-color);
+  color: var(--text-color-alt);
+
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button:hover {
+  color: var(--primary-color);
+  background-color: var(--background-color);
+}
+
 
 .main-content {
   max-width: 60rem;
