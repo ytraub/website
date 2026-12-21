@@ -1,6 +1,6 @@
 baseURL = 'https://example.org/'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = 'Team mindfactory'
 
 [menus]
 [[menus.main]]
@@ -22,6 +22,23 @@ weight = 30
 name = "WRO"
 url = "https://worldrobotolympiad.ch"
 weight = 40
+
+[[menus.main]]
+name = "Projects"
+pageRef = "/projects"
+weight = 3
+
+[[menus.main]]
+name = "Web Design"
+pageRef = "/projects/web-design"
+parent = "Projects"
+weight = 1
+
+[[menus.main]]
+name = "Photography"
+pageRef = "/projects/photography"
+parent = "Projects"
+weight = 2
 
 [module]
 [module.hugoVersion]

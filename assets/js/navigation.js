@@ -6,6 +6,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!navigation || !toggle) return;
 
     const menu = navigation.querySelector(".navigation-menu");
+    menu.querySelectorAll(":scope > li").forEach((item, index) => {
+        item.style.setProperty("--i", index + 1);
+    });
 
     function closeMenu() {
         navigation.classList.remove("is-open");
