@@ -14,16 +14,6 @@
     box-sizing: border-box;
     overflow: hidden;
     cursor: pointer;
-
-    transition:
-        transform 0.35s ease,
-        box-shadow 0.35s ease;
-}
-
-/* Card hover */
-
-.member-card:hover {
-    transform: translateY(-8px);
 }
 
 /* Image */
@@ -63,10 +53,6 @@
     transition:
         transform 0.35s ease,
         color 0.35s ease;
-}
-
-.member-card:hover .member-text {
-    transform: translateY(-3px);
 }
 
 /* Description overlay */

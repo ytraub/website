@@ -1,31 +1,31 @@
 {{/*
 Usage:
 {{ partial "carousel.html" (dict
-"folder" "images/gallery"
+"images" .Params.gallery
 "id" "homepage-gallery"
 "autoplay" false
 ) }}
 */}}
 
-{{- $folder := .folder }}
+{{- $images := .images }}
 {{- $id := .id | default "carousel" }}
 {{- $autoplay := .autoplay | default false }}
-
-{{- $images := resources.Match (printf "%s/*" $folder) }}
-
-{{- $images = where $images "MediaType.MainType" "image" }}
 
 {{- if $images }}
 <section class="carousel" id="{{ $id }}" data-carousel {{ if $autoplay }}data-autoplay="true" {{ end }}>
     <div class="carousel-track">
-
         {{- range $index, $image := $images }}
         <div class="carousel-slide{{ if eq $index 0 }} active{{ end }}">
-            <img src="{{ $image.RelPermalink }}" alt="{{ $image.Name }}"
+            <img src="{{ $image.src | default $image }}" alt="{{ $image.alt | default "" }}"
                 loading="{{ if eq $index 0 }}eager{{ else }}lazy{{ end }}">
+
+            {{- with $image.caption }}
+            <div class="carousel-caption">
+                <p>{{ . }}</p>
+            </div>
+            {{- end }}
         </div>
         {{- end }}
-
     </div>
 
     <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous slide">
@@ -43,6 +43,5 @@ Usage:
             aria-current="{{ if eq $index 0 }}true{{ else }}false{{ end }}"></button>
         {{- end }}
     </div>
-
 </section>
 {{- end }}
