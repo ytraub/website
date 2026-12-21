@@ -1,51 +1,82 @@
-{{- /*
-Renders a menu for the given menu ID.
 
-@context {page} page The current page.
-@context {string} menuID The menu ID.
+{{- /*
+Renders a responsive menu for the given menu ID.
 */}}
 
 {{- $page := .page }}
 {{- $menuID := .menuID }}
 
 {{- with index site.Menus $menuID }}
-<nav class="navigation">
-  <ul>
-    {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
+<nav class="navigation" aria-label="Main navigation">
+
+  <button
+    class="menu-toggle"
+    type="button"
+    aria-label="Open navigation"
+    aria-expanded="false"
+    aria-controls="nav-menu"
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <ul class="navigation-menu" id="nav-menu">
+    {{- partial "inline/menu/walk.html" (dict
+      "page" $page
+      "menuEntries" .
+    ) }}
   </ul>
+
 </nav>
 {{- end }}
 
 {{- define "_partials/inline/menu/walk.html" }}
 {{- $page := .page }}
+
 {{- range .menuEntries }}
 
-{{- /* Base attributes including your custom class */ -}}
-{{- $attrs := dict "href" .URL "class" "header-link" }}
+  {{- $attrs := dict "href" .URL "class" "header-link" }}
 
-{{- if $page.IsMenuCurrent .Menu . }}
-{{- $attrs = merge $attrs (dict "class" "header-link active" "aria-current" "page") }}
-{{- else if $page.HasMenuCurrent .Menu .}}
-{{- $attrs = merge $attrs (dict "class" "header-link ancestor" "aria-current" "true") }}
-{{- end }}
-
-{{- $name := .Name }}
-{{- with .Identifier }}
-{{- with T . }}
-{{- $name = . }}
-{{- end }}
-{{- end }}
-
-<li>
-  <a {{- range $k, $v :=$attrs }} {{- with $v }} {{- printf " %s=%q" $k $v | safeHTMLAttr }} {{- end }} {{- end -}}>
-    {{- $name -}}
-  </a>
-  {{- with .Children }}
-  <ul>
-    {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
-  </ul>
+  {{- if $page.IsMenuCurrent .Menu . }}
+    {{- $attrs = merge $attrs (dict
+      "class" "header-link active"
+      "aria-current" "page"
+    ) }}
+  {{- else if $page.HasMenuCurrent .Menu . }}
+    {{- $attrs = merge $attrs (dict
+      "class" "header-link ancestor"
+      "aria-current" "true"
+    ) }}
   {{- end }}
-</li>
+
+  {{- $name := .Name }}
+
+  {{- with .Identifier }}
+    {{- with T . }}
+      {{- $name = . }}
+    {{- end }}
+  {{- end }}
+
+  <li>
+    <a {{- range $k, $v := $attrs }}
+      {{- with $v }}
+        {{- printf " %s=%q" $k $v | safeHTMLAttr }}
+      {{- end }}
+    {{- end }}>
+      {{- $name -}}
+    </a>
+
+    {{- with .Children }}
+      <ul class="submenu">
+        {{- partial "inline/menu/walk.html" (dict
+          "page" $page
+          "menuEntries" .
+        ) }}
+      </ul>
+    {{- end }}
+
+  </li>
 
 {{- end }}
 {{- end }}
