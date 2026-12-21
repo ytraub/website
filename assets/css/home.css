@@ -1,5 +1,6 @@
 @import "components/member-card.css";
 @import "components/sponsor-bar.css";
+@import "components/carousel.css";
 
 .hero {
     height: calc(100vh - var(--header-height));

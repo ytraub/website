@@ -1,0 +1,48 @@
+{{/*
+Usage:
+{{ partial "carousel.html" (dict
+"folder" "images/gallery"
+"id" "homepage-gallery"
+"autoplay" false
+) }}
+*/}}
+
+{{- $folder := .folder }}
+{{- $id := .id | default "carousel" }}
+{{- $autoplay := .autoplay | default false }}
+
+{{- $images := resources.Match (printf "%s/*" $folder) }}
+
+{{- $images = where $images "MediaType.MainType" "image" }}
+
+{{- if $images }}
+<section class="carousel" id="{{ $id }}" data-carousel {{ if $autoplay }}data-autoplay="true" {{ end }}>
+    <div class="carousel-track">
+
+        {{- range $index, $image := $images }}
+        <div class="carousel-slide{{ if eq $index 0 }} active{{ end }}">
+            <img src="{{ $image.RelPermalink }}" alt="{{ $image.Name }}"
+                loading="{{ if eq $index 0 }}eager{{ else }}lazy{{ end }}">
+        </div>
+        {{- end }}
+
+    </div>
+
+    <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous slide">
+        &#8592;
+    </button>
+
+    <button class="carousel-arrow carousel-next" type="button" aria-label="Next slide">
+        &#8594;
+    </button>
+
+    <div class="carousel-dots" aria-label="Choose slide">
+        {{- range $index, $image := $images }}
+        <button class="carousel-dot{{ if eq $index 0 }} active{{ end }}" type="button"
+            aria-label="Go to slide {{ add $index 1 }}"
+            aria-current="{{ if eq $index 0 }}true{{ else }}false{{ end }}"></button>
+        {{- end }}
+    </div>
+
+</section>
+{{- end }}

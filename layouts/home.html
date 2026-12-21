@@ -30,6 +30,12 @@
       </div>
     </section>
 
+    {{ partial "carousel.html" (dict
+    "folder" "img/gallery"
+    "id" "homepage-gallery"
+    "autoplay" false
+    ) }}
+
     {{ partial "sponsor-bar.html" }}
   </div>
 </div>
