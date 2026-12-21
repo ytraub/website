@@ -1,0 +1,13 @@
+<div class="sponsor-bar">
+    <div class="sponsor-track">
+        {{ $sponsors := resources.Match "img/sponsors/*" }}
+
+        {{ range seq 0 3 }}
+        {{ range $sponsors }}
+        <div class="sponsor-item">
+            <img src="{{ .RelPermalink }}" alt="{{ .Name }}">
+        </div>
+        {{ end }}
+        {{ end }}
+    </div>
+</div>
