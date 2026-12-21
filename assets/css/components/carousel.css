@@ -48,7 +48,9 @@
 
 /* Caption */
 
-.carousel-caption {
+.carousel-caption  {
+    text-align: start;
+
     position: absolute;
     bottom: 0;
     left: 0;

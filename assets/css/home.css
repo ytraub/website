@@ -87,7 +87,12 @@
     gap: 4rem;
 }
 
-.member-cards {
+.section-body {
+    width: 100%;
+    min-width: 0;
+}
+
+.col {
     width: 100%;
 
     display: flex;

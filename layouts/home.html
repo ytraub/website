@@ -10,13 +10,15 @@
 </div>
 
 <div class="content">
+  {{ partial "sponsor-bar.html" }}
+
   <div class="max-w-container">
     <section class="content-section">
       <div class="section-header">
         <h2>Team</h2>
         <p>the big family :D</p>
       </div>
-      <div class="section-body member-cards">
+      <div class="section-body col">
         {{ range where (where site.RegularPages "Section" "teammembers") ".Params.visible" true }}
         {{ partial "member-card.html" . }}
         {{ end }}
@@ -24,19 +26,19 @@
     </section>
 
     <section class="content-section">
-      <div class="section-text">
-        <h2>FLL</h2>
-        <p>Die Kategorien kurz erklärt</p>
+      <div class="section-header">
+        <h2>Insights</h2>
+        <p>behind the scenes</p>
+      </div>
+      <div class="section-body col">
+        {{ partial "carousel.html" (dict
+        "images" .Params.gallery
+        "id" "homepage-gallery"
+        "autoplay" false
+        ) }}
       </div>
     </section>
 
-    {{ partial "carousel.html" (dict
-    "images" .Params.gallery
-    "id" "homepage-gallery"
-    "autoplay" false
-    ) }}
-
-    {{ partial "sponsor-bar.html" }}
   </div>
 </div>
 
