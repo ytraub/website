@@ -47,9 +47,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     // Section reveal animation
-    const sections = document.querySelectorAll(".content-section");
+    const fadeIns = document.querySelectorAll(".fade-in");
 
-    const sectionObserver = new IntersectionObserver((entries, observer) => {
+    const fadeInObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (!entry.isIntersecting) return;
 
@@ -60,5 +60,5 @@ document.addEventListener("DOMContentLoaded", () => {
         threshold: 0.15
     });
 
-    sections.forEach(section => sectionObserver.observe(section));
+    fadeIns.forEach(fadeIn => fadeInObserver.observe(fadeIn));
 });

@@ -86,7 +86,9 @@
     flex-direction: column;
     align-items: center;
     gap: 4rem;
+}
 
+.fade-in {
     opacity: 0;
     transform: translateY(20px);
     transition:
@@ -94,7 +96,7 @@
         transform 0.8s ease-out;
 }
 
-.content-section.visible {
+.fade-in.visible {
     opacity: 1;
     transform: translateY(0);
 }
@@ -191,9 +193,9 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .content-section {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
+    .fade-in {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
 }
