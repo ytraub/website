@@ -102,3 +102,10 @@
 
     gap: 2rem;
 }
+
+.fll-stats {
+    width: 100%;
+    
+    display: flex;
+    justify-content: space-around;
+}

@@ -60,6 +60,8 @@ a:not(.header-link):hover {
 h1,
 h2,
 h3,
+h4,
+h5,
 button {
   font-family: "Roboto Mono", monospace;
 }
@@ -75,6 +77,16 @@ h2 {
 }
 
 h3 {
+  font-size: 2.25rem;
+  font-weight: 500;
+}
+
+h4 {
+  font-size: 1.75rem;
+  font-weight: 500;
+}
+
+h5 {
   font-size: 1.25rem;
   font-weight: 500;
 }
