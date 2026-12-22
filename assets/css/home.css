@@ -105,7 +105,27 @@
 
 .fll-stats {
     width: 100%;
-    
+    box-sizing: border-box;
+
     display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+
+    align-items: stretch;
     justify-content: space-around;
+
+    padding: 0 6rem;
+}
+
+@media (max-width: 767px) {
+    .fll-stats {
+        flex-direction: column;
+    
+        gap: 2rem;
+    }
+}
+
+
+.counter {
+    font-variant-numeric: tabular-nums;
 }
