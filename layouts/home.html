@@ -17,10 +17,10 @@
     <section class="content-section">
       <div class="section-header">
         <h2>FIRST LEGO League</h2>
-        {{/* <p>the competition</p> */}}
+        <p>the competition</p>
       </div>
       <div class="section-body fll">
-        <div class="fll-stats">
+        <div class="stats">
           <div>
             <h3 class="counter" data-target="110">0+</h3>
             <p>Countries</p>
@@ -34,6 +34,52 @@
           <div>
             <h3 class="counter" data-target="3700">0+</h3>
             <p>Events</p>
+          </div>
+        </div>
+        <div class="categories">
+          <div class="category img-left">
+            <div class="category-image">
+              {{ with resources.Get "img/gallery/a.jpg" }}
+              <img src="{{ .RelPermalink }}" alt="">
+              {{ end }}
+            </div>
+            <div class="category-text">
+              <h4>Robot Game</h4>
+              <p>Jedes Team tritt in drei Vorrunden zum Robot-Game an. Bei jedem Match hat das Team die Chance,
+                möglichst viele Punkte zu sammeln. Kein Match steht mit dem vorherigen in Zusammenhang – es zählt nur
+                das Match mit der höchsten Punktzahl. Das Team, welches die höchste Punktzahl erzielen kann, erhält
+                automatisch 50 Wertungspunkte.</p>
+            </div>
+          </div>
+          <div class="category img-right">
+            <div class="category-image">
+              {{ with resources.Get "img/gallery/b.jpg" }}
+              <img src="{{ .RelPermalink }}" alt="">
+              {{ end }}
+            </div>
+            <div class="category-text">
+              <h4>Teamwork</h4>
+              <p>Teamwork ist für den Erfolg von FLL unabdingbar, stellt eine Hauptvoraussetzung in jedem Team dar und
+                umfasst folgende Punkte:
+
+                > Vertrauen, Leistungsbereitschaft und Begeisterung
+                > Fähigkeit zur Problemlösung
+                > Verständnis und Respekt für andere
+                > Teaminteraktion und Gruppendynamik</p>
+            </div>
+          </div>
+          <div class="category img-left">
+            <div class="category-image">
+              {{ with resources.Get "img/gallery/c.jpg" }}
+              <img src="{{ .RelPermalink }}" alt="">
+              {{ end }}
+            </div>
+            <div class="category-text">
+              <h4>Research</h4>
+              <p>Der FLL Pokal für die Beste Forschung wird dem FLL Team verliehen, welches durch qualitativ hochwertige
+                Forschung, innovative Lösungen und eine kreative Präsentation das tiefste Verständnis der verschiedenen
+                Fachrichtungen und Aspekte zeigt, die mit dem FLL Forschungsauftrag verbunden sind</p>
+            </div>
           </div>
         </div>
       </div>
