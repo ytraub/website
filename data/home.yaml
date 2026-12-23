@@ -1,0 +1,30 @@
+hero:
+  title: Website
+  subtitle: Very nice Websiet
+  button_text: a
+  button_url: a
+  background: /images/Screenshot 2026-12-11 131102.png
+competition:
+  title: Overwiev here haha
+  subtitle: heheha
+  stats:
+    - value: 67
+      label: hello
+    - value: 56
+      label: hello2
+  categories:
+    - title: test test
+      description: description test
+      image: /images/Screenshot 2026-07-25 154427.png
+      imageRight: false
+team:
+  title: team
+  subtitle: team team team
+insights:
+  title: some insights man
+  subtitle: yesss
+  gallery:
+    - /images/Screenshot 2026-03-15 194027.png
+    - /images/Screenshot 2026-03-19 155259.png
+    - /images/Screenshot 2026-03-15 194116.png
+    - /images/Screenshot 2026-08-15 104147.png
