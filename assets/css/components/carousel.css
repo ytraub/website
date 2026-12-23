@@ -58,7 +58,7 @@
 
     padding: 3rem 2rem 2rem;
 
-    color: var(--text-color-alt);
+    color: var(--text-color);
 
     background: linear-gradient(transparent,
             rgba(0, 0, 0, 0.7));

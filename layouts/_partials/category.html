@@ -1,11 +1,14 @@
 <div class="category {{ if .imageRight }}img-right{{ else }}img-left{{ end }} fade-in">
+
     <div class="category-image">
-        {{ with resources.GetMatch .image }}
-        <img src="{{ .RelPermalink }}" alt="{{ $.title }}">
+        {{ with .image }}
+        <img src="{{ . | relURL }}" alt="{{ $.title }}">
         {{ end }}
     </div>
+
     <div class="category-text">
         <h4>{{ .title }}</h4>
-        <p>{{ .description }}</p>
+        {{ .description | markdownify }}
     </div>
+
 </div>

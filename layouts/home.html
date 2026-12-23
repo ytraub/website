@@ -1,12 +1,13 @@
 {{ define "main" }}
 
-<div class="hero">
+{{ $home := site.Data.home }}
+
+<div class="hero" {{ with $home.hero.background }}style="background-image: url('{{ . | relURL }}')" {{ end }}>
   <div class="hero-overlay"></div>
 
   <div class="hero-text">
-    <h1>Team mindfactory</h1>
-    <p>Here we need a very interseting subtitle i think</p>
-    <button>Call To Action</button>
+    <h1>{{ $home.hero.title }}</h1>
+    <p>{{ $home.hero.subtitle }}</p>
   </div>
 </div>
 
@@ -14,77 +15,45 @@
   {{ partial "sponsor-bar.html" }}
 
   <div class="max-w-container">
-    <section class="content-section">
+
+    <!-- Competition -->
+    <section class="content-section" id="competition">
       <div class="section-header">
-        <h2>FIRST LEGO League</h2>
-        <p>the competition</p>
+        <h2>{{ $home.competition.title }}</h2>
+        <p>{{ $home.competition.subtitle }}</p>
       </div>
+
       <div class="section-body fll">
-        <div class="section-divider full">
-        </div>
+
+        <div class="section-divider full"></div>
+
         <div class="stats fade-in">
+          {{ range $home.competition.stats }}
           <div>
-            <h3 class="counter" data-target="110">0+</h3>
-            <p>Countries</p>
+            <h3 class="counter" data-target="{{ .value }}">0+</h3>
+            <p>{{ .label }}</p>
           </div>
-
-          <div>
-            <h3 class="counter" data-target="679000">0+</h3>
-            <p>Participants</p>
-          </div>
-
-          <div>
-            <h3 class="counter" data-target="3700">0+</h3>
-            <p>Events</p>
-          </div>
+          {{ end }}
         </div>
 
-        <div class="section-divider full">
-        </div>
+        <div class="section-divider full"></div>
 
         <div class="categories">
-          {{ partial "category.html" (dict
-          "title" "Robot Game"
-          "description" `Jedes Team tritt in drei Vorrunden zum Robot-Game an. Bei jedem Match hat das Team die Chance,
-          möglichst viele Punkte zu sammeln. Kein Match steht mit dem vorherigen in Zusammenhang – es zählt nur
-          das Match mit der höchsten Punktzahl. Das Team, welches die höchste Punktzahl erzielen kann, erhält
-          automatisch 50 Wertungspunkte.`
-          "image" "img/gallery/a.jpg"
-          "imageRight" true
-          ) }}
-          {{ partial "category.html" (dict
-          "title" "Research"
-          "description" `Der FLL Pokal für die Beste Forschung wird dem FLL Team verliehen, welches durch qualitativ
-          hochwertige
-          Forschung, innovative Lösungen und eine kreative Präsentation das tiefste Verständnis der verschiedenen
-          Fachrichtungen und Aspekte zeigt, die mit dem FLL Forschungsauftrag verbunden sind`
-          "image" "img/gallery/b.jpg"
-          "imageRight" false
-          ) }}
-          {{ partial "category.html" (dict
-          "title" "Teamwork"
-          "description" `Teamwork ist für den Erfolg von FLL unabdingbar, stellt eine Hauptvoraussetzung in jedem Team
-          dar und
-          umfasst folgende Punkte:
-
-          > Vertrauen, Leistungsbereitschaft und Begeisterung
-          > Fähigkeit zur Problemlösung
-          > Verständnis und Respekt für andere
-          > Teaminteraktion und Gruppendynamik`
-          "image" "img/gallery/c.jpg"
-          "imageRight" true
-          ) }}
-
-
+          {{ range $home.competition.categories }}
+          {{ partial "category.html" . }}
+          {{ end }}
         </div>
+
       </div>
     </section>
 
+    <!-- Team -->
     <section class="content-section fade-in">
       <div class="section-header">
-        <h2>Team</h2>
-        <p>the big family :D</p>
+        <h2>{{ $home.team.title }}</h2>
+        <p>{{ $home.team.subtitle }}</p>
       </div>
+
       <div class="section-body col">
         {{ range where (where site.RegularPages "Section" "teammembers") ".Params.visible" true }}
         {{ partial "member-card.html" . }}
@@ -92,14 +61,16 @@
       </div>
     </section>
 
+    <!-- Insights -->
     <section class="content-section fade-in">
       <div class="section-header">
-        <h2>Insights</h2>
-        <p>behind the scenes</p>
+        <h2>{{ $home.insights.title }}</h2>
+        <p>{{ $home.insights.subtitle }}</p>
       </div>
+
       <div class="section-body col">
         {{ partial "carousel.html" (dict
-        "images" .Params.gallery
+        "images" $home.insights.gallery
         "id" "homepage-gallery"
         "autoplay" false
         ) }}
@@ -108,10 +79,5 @@
 
   </div>
 </div>
-
-
-</div>
-
-
 
 {{ end }}
