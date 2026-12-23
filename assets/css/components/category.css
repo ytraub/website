@@ -31,12 +31,11 @@
     flex-shrink: 0;
 
     overflow: hidden;
+    border-radius: 10%;
 }
 
 .category-image img {
     display: block;
-
-    border-radius: 10%;
 
     width: 100%;
     height: 100%;
@@ -45,6 +44,11 @@
     transition:
         transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
         filter 0.4s ease;
+}
+
+.category-image:hover img {
+    transform: scale(1.1);
+    filter: brightness(1.2);
 }
 
 @media (max-width: 767px) {
