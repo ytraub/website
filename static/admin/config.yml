@@ -12,7 +12,7 @@ singletons:
   - name: home
     label: Homepage
     icon: home
-    file: data/home.yaml
+    file: data/home.yml
     fields:
       # Hero
       - name: hero
@@ -73,7 +73,11 @@ singletons:
           - name: gallery
             label: Gallery Images
             widget: list
-            field: { name: image, label: Image, widget: image }
+            summary: "{{caption}}"
+            fields:
+              - { name: src, label: Image, widget: image }
+              - { name: alt, label: Alt Text, widget: string }
+              - { name: caption, label: Caption, widget: string }
 
 # Content collections
 collections:
