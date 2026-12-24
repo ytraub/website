@@ -21,8 +21,8 @@ singletons:
         fields:
           - { name: title, label: Title, widget: string }
           - { name: subtitle, label: Subtitle, widget: text }
-          - { name: button_text, label: Button Text, widget: string }
-          - { name: button_url, label: Button URL, widget: string }
+          #- { name: button_text, label: Button Text, widget: string }
+          #- { name: button_url, label: Button URL, widget: string }
           - { name: background, label: Background Image, widget: image }
 
       # FIRST LEGO League
@@ -81,27 +81,19 @@ singletons:
 
 # Content collections
 collections:
-  - name: teammembers
+  - name: members
     label: Team Members
-    folder: content/teammembers
-    path: "{{slug}}/index"
-    identifier_field: name
+    folder: data/members
+    extension: yml
+    format: yaml
     create: true
     delete: true
-    media_folder: ""
-    public_folder: ""
+    identifier_field: name
 
     fields:
       - name: name
         label: Name
         widget: string
-
-      - name: status
-        label: Status
-        widget: select
-        options:
-          - Coach
-          - Team Member
 
       - name: description
         label: Description
@@ -110,6 +102,21 @@ collections:
       - name: image
         label: Image
         widget: image
+
+      - name: firstYear
+        label: First Season
+        widget: number
+        value_type: int
+        min: 2000
+        max: 2030
+
+      - name: lastYear
+        label: Last Season
+        widget: number
+        value_type: int
+        min: 2000
+        max: 2030
+        required: false
 
       - name: visible
         label: Visible

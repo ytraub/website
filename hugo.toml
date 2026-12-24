@@ -5,12 +5,12 @@ title = 'Team mindfactory'
 [menus]
 [[menus.main]]
 name = "Season"
-pageRef = "/seasons"
+pageRef = "/season"
 weight = 10
 
 [[menus.main]]
 name = "Current Season"
-pageRef = "/projects/web-design"
+pageRef = "/season/current"
 parent = "Season"
 weight = 1
 
