@@ -1,45 +1,40 @@
 hero:
-  title: "Team mindfactory"
-  subtitle: "Here we need a very interesting subtitle"
-  button_text: "Learn More"
-  button_url: "#competition"
-  background: "/img/landing.jpg"
-
+  title: Team mindfactory
+  subtitle: Here we need a very interesting subtitle
+  button_text: Learn More
+  button_url: '#competition'
+  background: /images/uploads/2026-05-02_14-57-26.jpg
 competition:
-  title: "FIRST LEGO League"
-  subtitle: "The competition"
-
+  title: FIRST LEGO League
+  subtitle: The competition
   stats:
     - value: 110
-      label: "Countries"
+      label: Countries
     - value: 679000
-      label: "Participants"
+      label: Participants
     - value: 3700
-      label: "Events"
-
+      label: Events
   categories:
-    - title: "Robot Game"
-      description: |
+    - title: Robot Game
+      description: |-
         Jedes Team tritt in drei Vorrunden zum Robot-Game an.
         Bei jedem Match hat das Team die Chance, möglichst viele
         Punkte zu sammeln. Kein Match steht mit dem vorherigen
         in Zusammenhang – es zählt nur das Match mit der höchsten
         Punktzahl. Das Team mit der höchsten Punktzahl erhält
         automatisch 50 Wertungspunkte.
-      image: "/img/gallery/a.jpg"
+      image: /images/uploads/2026-05-01_14-42-21.jpg
       imageRight: true
-
-    - title: "Research"
-      description: |
+    - title: Research
+      description: |-
         Der FLL Pokal für die Beste Forschung wird dem FLL Team
         verliehen, welches durch qualitativ hochwertige Forschung,
         innovative Lösungen und eine kreative Präsentation das
         tiefste Verständnis der verschiedenen Fachrichtungen zeigt.
-      image: "/img/gallery/b.jpg"
+      image: /images/uploads/Screenshot 2026-03-19 155321.png
       imageRight: false
-
-    - title: "Teamwork"
-      description: |
+    - title: Teamwork
+      description: |-
         Teamwork ist für den Erfolg von FLL unabdingbar und stellt
         eine Hauptvoraussetzung in jedem Team dar.
 
@@ -47,26 +42,21 @@ competition:
         Fähigkeit zur Problemlösung
         Verständnis und Respekt für andere
         Teaminteraktion und Gruppendynamik
-      image: "/img/gallery/c.jpg"
+      image: https://picsum.photos/id/106/1920/1280.webp
       imageRight: true
-
 team:
-  title: "Team"
-  subtitle: "The big family :D"
-
+  title: Team
+  subtitle: The big family :D
 insights:
-  title: "Insights"
-  subtitle: "Behind the scenes"
-
+  title: Insights
+  subtitle: Behind the scenes
   gallery:
-    - src: "img/gallery/a.jpg"
-      alt: "Mountain landscape"
-      caption: "The mountains"
-
-    - src: "img/gallery/b.jpg"
-      alt: "A beautiful lake"
-      caption: "The lake"
-
-    - src: "img/gallery/c.jpg"
-      alt: "Forest landscape"
-      caption: "The forest"
+    - src: /images/uploads/2026-05-02_14-57-26.jpg
+      alt: Gewinner
+      caption: Gewinner
+    - src: /images/uploads/2026-05-01_14-42-21.jpg
+      alt: Robot Game
+      caption: Robot Game
+    - src: /images/uploads/2026-05-01_11-57-49.jpg
+      alt: Forest landscape
+      caption: The forest
