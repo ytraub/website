@@ -1,16 +1,16 @@
 <div class="member-card">
     <div class="member-image">
-        {{ with .Resources.GetMatch .Params.image }}
-            <img src="{{ .RelPermalink }}" alt="{{ $.Params.name }}">
+        {{ with .image }}
+        <img src="{{ . }}" alt="{{ $.name }}">
         {{ end }}
     </div>
 
     <div class="member-text">
-        <h5>{{ .Params.name }}</h5>
-        <p>{{ .Params.status }}</p>
+        <h5>{{ .name }}</h5>
+        <p>Team Member</p>
     </div>
 
     <div class="member-description">
-        {{ .Params.description | markdownify }}
+        <span>{{ .description | markdownify }}</span>
     </div>
 </div>

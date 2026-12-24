@@ -1,20 +1,18 @@
 {{ define "main" }}
 
-{{ $home := hugo.Data.home }}
+{{ $year := 2000 }}
 
-{{ $year := 2024 }}
-
-{{ range site.Data.teammembers }}
-{{ if and
-(le .year $year)
-(or (not .lastYear) (ge .lastYear $year))
-.visible
-}}
-<div>
-    <h3>{{ .name }}</h3>
-    <p>{{ .description }}</p>
-</div>
-{{ end }}
+{{ range hugo.Data.members }}
+    {{ if and
+    (le .year $year)
+    (or (not .lastYear) (ge .lastYear $year))
+    .visible
+    }}
+    <div>
+        <h3>{{ .name }}</h3>
+        <p>{{ .description }}</p>
+    </div>
+    {{ end }}
 {{ end }}
 
 {{end}}
