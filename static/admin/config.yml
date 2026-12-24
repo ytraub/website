@@ -50,7 +50,7 @@ singletons:
               - { name: image, label: Image, widget: image }
               - {
                   name: imageRight,
-                  label: Image on Right,
+                  label: Image Right,
                   widget: boolean,
                   default: false,
                 }
