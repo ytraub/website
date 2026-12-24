@@ -1,6 +1,6 @@
 {{ define "main" }}
 
-{{ $home := site.Data.home }}
+{{ $home := hugo.Data.home }}
 
 <div class="hero" {{ with $home.hero.background }}style="background-image: url('{{ . | relURL }}')" {{ end }}>
   <div class="hero-overlay"></div>

@@ -4,41 +4,31 @@ title = 'Team mindfactory'
 
 [menus]
 [[menus.main]]
+name = "Season"
+pageRef = "/seasons"
+weight = 10
+
+[[menus.main]]
+name = "Current Season"
+pageRef = "/projects/web-design"
+parent = "Season"
+weight = 1
+
+[[menus.main]]
+name = "Past Seasons"
+pageRef = "/projects/photography"
+parent = "Season"
+weight = 2
+
+[[menus.main]]
 name = "Verein JuFoTec"
 url = "https://jufotec.ch/"
-weight = 10
+weight = 20
 
 [[menus.main]]
 name = "Sponsoring"
 url = "https://jufotec.ch/sponsoring/"
-weight = 20
-
-[[menus.main]]
-name = "Team mindfactory"
-url = "https://jufotec.ch/teammindfactory/"
 weight = 30
-
-[[menus.main]]
-name = "WRO"
-url = "https://worldrobotolympiad.ch"
-weight = 40
-
-[[menus.main]]
-name = "Projects"
-pageRef = "/projects"
-weight = 3
-
-[[menus.main]]
-name = "Web Design"
-pageRef = "/projects/web-design"
-parent = "Projects"
-weight = 1
-
-[[menus.main]]
-name = "Photography"
-pageRef = "/projects/photography"
-parent = "Projects"
-weight = 2
 
 [module]
 [module.hugoVersion]
