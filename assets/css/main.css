@@ -158,7 +158,7 @@ main {
   z-index: 1;
 }
 
-button:not("no-dflt") {
+button:not(.no-dflt) {
   position: relative;
   overflow: hidden;
   z-index: 1;
@@ -173,7 +173,7 @@ button:not("no-dflt") {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-button:not("no-dflt"):hover {
+button:not(.no-dflt):hover {
   color: var(--primary-color);
   background-color: var(--background-color);
 }

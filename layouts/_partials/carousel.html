@@ -38,7 +38,7 @@ Usage:
 
     <div class="carousel-dots" aria-label="Choose slide">
         {{- range $index, $image := $images }}
-        <button class="carousel-dot{{ if eq $index 0 }} active{{ end }}" type="button"
+        <button class="carousel-dot{{ if eq $index 0 }} active{{ end }} no-dflt" type="button"
             aria-label="Go to slide {{ add $index 1 }}"
             aria-current="{{ if eq $index 0 }}true{{ else }}false{{ end }}"></button>
         {{- end }}
