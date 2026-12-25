@@ -1,15 +1,14 @@
 {{ define "main" }}
 
-{{ $year := 2000 }}
+{{ $year := 2009 }}
 
 {{ range hugo.Data.members }}
 {{ if and
-(le .year $year)
+(le .firstYear $year)
 (or (not .lastYear) (ge .lastYear $year))
 .visible
 }}
 <div>
-    Hello
     <h3>{{ .name }}</h3>
     <p>{{ .description }}</p>
 </div>
