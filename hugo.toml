@@ -10,7 +10,7 @@ weight = 10
 
 [[menus.main]]
 name = "Season Archive"
-url = "/seasons"
+pageRef = "/seasons"
 weight = 20
 
 [[menus.main]]
