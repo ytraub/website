@@ -42,6 +42,9 @@
     transform: translate(-50%, -50%);
 
     width: 90%;
+    text-wrap: nowrap;
+
+    overflow: hidden;
 }
 
 .hero-buttons {
