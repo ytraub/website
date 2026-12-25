@@ -3,9 +3,11 @@
 
 <div class="header-content">
     <div class="logo-container">
-        {{ with resources.Get "img/logo-no-bg.png" }}
-        <img class="logo" src="{{ .RelPermalink }}" alt="mindfactory logo">
-        {{ end }}
+        <a href="/">
+            {{ with resources.Get "img/logo-no-bg.png" }}
+            <img class="logo" src="{{ .RelPermalink }}" alt="mindfactory logo">
+            {{ end }}
+        </a>
 
     </div>
 
