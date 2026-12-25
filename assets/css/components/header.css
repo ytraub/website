@@ -57,8 +57,9 @@ header {
     display: inline-block;
     position: relative;
     color: #ffffff;
-    padding: 0.5rem 0;
-    font-family: "Roboto Mono", monospace;
+    padding: 0.25rem 0;
+    
+    font-weight: 300;
 }
 
 .header-link::after {
@@ -76,9 +77,14 @@ header {
 }
 
 .header-link:hover::after,
-.header-link.active::after,
 .header-link.ancestor::after {
     transform: scaleX(1);
+}
+
+.header-link.active {
+    font-weight: 800;
+
+    font-family: "Roboto Mono", monospace;
 }
 
 .submenu {
@@ -132,7 +138,7 @@ header {
     height: 2px;
     margin: 5px 0;
 
-    background: white;
+    background: #ffffff;
     transition:
         transform 0.3s ease,
         opacity 0.2s ease;
