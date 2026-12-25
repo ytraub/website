@@ -4,25 +4,13 @@ title = 'Team mindfactory'
 
 [menus]
 [[menus.main]]
-name = "Season"
-pageRef = "/season"
+name = "Current Season"
+pageRef = "/seasons/current"
 weight = 10
 
 [[menus.main]]
-name = "Current Season"
-pageRef = "/season/current"
-parent = "Season"
-weight = 1
-
-[[menus.main]]
-name = "Past Seasons"
-pageRef = "/projects/photography"
-parent = "Season"
-weight = 2
-
-[[menus.main]]
-name = "Verein JuFoTec"
-url = "https://jufotec.ch/"
+name = "Season Archive"
+url = "/seasons"
 weight = 20
 
 [[menus.main]]
