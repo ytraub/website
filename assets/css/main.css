@@ -163,12 +163,15 @@ button:not(.no-dflt) {
   overflow: hidden;
   z-index: 1;
 
-  padding: 1rem;
+  padding: 1rem 1.8rem;
   border-radius: 99px;
   border: 2px solid var(--primary-color);
 
   background: var(--primary-color);
   color: var(--text-color-alt);
+
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 
   transition: background-color 0.3s ease, color 0.3s ease;
 }
