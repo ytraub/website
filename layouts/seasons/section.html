@@ -1,6 +1,6 @@
 {{ define "main" }}
 
-{{ $year := 2009 }}
+{{ $year := 2011 }}
 
 {{ range hugo.Data.members }}
 {{ if and
@@ -8,10 +8,7 @@
 (or (not .lastYear) (ge .lastYear $year))
 .visible
 }}
-<div>
-    <h3>{{ .name }}</h3>
-    <p>{{ .description }}</p>
-</div>
+{{ partial "member-card.html" . }}
 {{ end }}
 {{ end }}
 
