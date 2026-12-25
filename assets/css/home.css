@@ -128,6 +128,10 @@
     justify-content: space-around;
 }
 
+#team {
+    scroll-margin-top: calc(var(--header-height) + 4rem);
+}
+
 .categories {
     display: flex;
     flex-direction: column;

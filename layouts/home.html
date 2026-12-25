@@ -12,8 +12,12 @@
     </div>
 
     <div class="hero-buttons">
-      <button>The Team</button>
-      <button>Current Season</button>
+      <a href="#team">
+        <button>The Team</button>
+      </a>
+      <a href="/seasons/current">
+        <button>Current Season</button>
+      </a>
     </div>
   </div>
 </div>
@@ -55,7 +59,7 @@
     </section>
 
     <!-- Team -->
-    <section class="content-section fade-in">
+    <section class="content-section fade-in" id="team">
       <div class="section-header">
         <h2>{{ $home.team.title }}</h2>
         <p>{{ $home.team.subtitle }}</p>
