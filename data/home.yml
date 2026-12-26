@@ -6,7 +6,7 @@ hero:
   button_url: '#competition'
 competition:
   title: FIRST LEGO League
-  subtitle: The competition
+  subtitle: Der Wettbewerb
   stats:
     - value: 110
       label: Countries
