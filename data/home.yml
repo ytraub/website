@@ -1,9 +1,9 @@
 hero:
   title: Team mindfactory
   subtitle: Here we need a very interesting subtitle
+  background: https://picsum.photos/id/387/1920/1280.webp
   button_text: Learn More
   button_url: '#competition'
-  background: /images/uploads/2026-05-02_14-57-26.jpg
 competition:
   title: FIRST LEGO League
   subtitle: The competition
