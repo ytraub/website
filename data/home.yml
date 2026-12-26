@@ -1,7 +1,7 @@
 hero:
   title: Team mindfactory
   subtitle: Here we need a very interesting subtitle I think
-  background: images/uploads/2026-05-02_14-57-26.jpg
+  background: /website/images/uploads/2026-05-02_14-57-26.jpg
   button_text: Learn More
   button_url: '#competition'
 competition:
@@ -17,15 +17,15 @@ competition:
   categories:
     - title: Robot Game
       description: Jedes Team absolviert drei offizielle Robot-Game-Matches. Dabei hat es pro Match 2 Minuten und 30 Sekunden Zeit, mit seinem selbst gebauten und programmierten Roboter möglichst viele Aufgaben auf dem Spielfeld selbstständig zu lösen und Punkte zu sammeln. Die drei Matches sind unabhängig voneinander, für die Wertung zählt das beste erzielte Ergebnis. Bei Punktegleichstand werden die weiteren Match-Ergebnisse zum Vergleich herangezogen. Die erreichte Punktzahl fliesst in die Gesamtwertung des Wettbewerbs ein.
-      image: /images/uploads/2026-05-01_14-42-21.jpg
+      image: /website/images/uploads/2026-05-01_14-42-21.jpg
       imageRight: true
     - title: Forschung
       description: Jedes Team beschäftigt sich mit einem selbst gewählten Problem, das zum aktuellen Saisonthema passt. Ziel ist es, eine innovative Lösung zu entwickeln, die das Problem verbessert oder löst. Dazu recherchiert das Team, sammelt Informationen, entwickelt Ideen und arbeitet einen eigenen Lösungsvorschlag aus. Am Wettbewerb präsentiert das Team sein Projekt den Juror:innen und erklärt dabei das Problem, die entwickelte Lösung sowie den Entwicklungsprozess.
-      image: /images/uploads/2026-05-02_14-57-23.jpg
+      image: /website/images/uploads/2026-05-02_14-57-23.jpg
       imageRight: false
     - title: Grundwerte
       description: Die Grundwerte begleiten das Team während des gesamten Wettbewerbs. Dabei stehen Zusammenarbeit, gegenseitiger Respekt, Inklusion, Entdeckung und Innovation im Mittelpunkt. Die Teams zeigen, wie sie gemeinsam Herausforderungen meistern, eigene Ideen entwickeln und andere respektvoll behandeln. Am Wettbewerbstag wird beobachtet, wie diese Werte bei der Zusammenarbeit und bei der Präsentation des Forschungsprojekts sichtbar werden.
-      image: /images/uploads/2026-05-01_08-37-18.jpg
+      image: /website/images/uploads/2026-05-01_08-37-18.jpg
       imageRight: true
 team:
   title: Team
@@ -34,15 +34,15 @@ insights:
   title: Einblicke
   subtitle: Behind the scenes
   gallery:
-    - src: /images/uploads/2026-05-02_14-57-26.jpg
+    - src: /website/images/uploads/2026-05-02_14-57-26.jpg
       alt: Champion Finalist Award, Houston
       caption: Champion Finalist Award, Houston
-    - src: /images/uploads/2026-05-01_14-42-21.jpg
+    - src: /website/images/uploads/2026-05-01_14-42-21.jpg
       alt: Robot Game, Houston
       caption: Robot Game, HoustonGame
-    - src: /images/uploads/2026-05-01_11-57-49.jpg
+    - src: /website/images/uploads/2026-05-01_11-57-49.jpg
       alt: Teamfoto, Houston
       caption: Teamfoto, Houston
-    - src: /images/uploads/2026-05-02_14-57-23-1.jpg
+    - src: /website/images/uploads/2026-05-02_14-57-23-1.jpg
       alt: Siegerehrung, Houston
       caption: Siegerehrung, Houston
