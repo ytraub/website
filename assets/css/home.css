@@ -197,6 +197,25 @@
     gap: 1rem;
 }
 
+.contact-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+
+    padding: 1.1rem 1.5rem;
+
+    background: var(--text-color-light);
+    color: var(--primary-color);
+
+    text-decoration: none;
+    font-weight: 600;
+
+    min-width: 12rem;
+    transition: transform 0.25s ease,
+        background 0.25s ease;
+}
+
 .contact-button:hover {
     transform: translateY(-4px);
 }
