@@ -1,7 +1,7 @@
 hero:
   title: Team mindfactory
-  subtitle: Here we need a very interesting subtitle
-  background: https://picsum.photos/id/387/1920/1280.webp
+  subtitle: Here we need a very interesting subtitle I think
+  background: /images/uploads/2026-05-02_14-57-26.jpg
   button_text: Learn More
   button_url: '#competition'
 competition:
@@ -31,32 +31,31 @@ competition:
         verliehen, welches durch qualitativ hochwertige Forschung,
         innovative Lösungen und eine kreative Präsentation das
         tiefste Verständnis der verschiedenen Fachrichtungen zeigt.
-      image: /images/uploads/Screenshot 2026-03-19 155321.png
+      image: /images/uploads/2026-05-02_14-57-23.jpg
       imageRight: false
     - title: Teamwork
       description: |-
         Teamwork ist für den Erfolg von FLL unabdingbar und stellt
-        eine Hauptvoraussetzung in jedem Team dar.
-
-        Vertrauen, Leistungsbereitschaft und Begeisterung
-        Fähigkeit zur Problemlösung
-        Verständnis und Respekt für andere
+        eine Hauptvoraussetzung in jedem Team dar. Vertrauen, Leistungsbereitschaft und Begeisterung, Fähigkeit zur Problemlösung, Verständnis und Respekt für andere,
         Teaminteraktion und Gruppendynamik
-      image: https://picsum.photos/id/106/1920/1280.webp
+      image: /images/uploads/2026-05-01_08-37-18.jpg
       imageRight: true
 team:
   title: Team
   subtitle: The big family :D
 insights:
-  title: Insights
+  title: Einblicke
   subtitle: Behind the scenes
   gallery:
     - src: /images/uploads/2026-05-02_14-57-26.jpg
-      alt: Gewinner
+      alt: Champion Finalist Award, Houston
       caption: Gewinner
     - src: /images/uploads/2026-05-01_14-42-21.jpg
-      alt: Robot Game
+      alt: Robot Game, Houston
       caption: Robot Game
     - src: /images/uploads/2026-05-01_11-57-49.jpg
-      alt: Forest landscape
-      caption: The forest
+      alt: Teamfoto, Houston
+      caption: Teamphoto
+    - src: /images/uploads/2026-05-02_14-57-23-1.jpg
+      alt: Siegerehrung, Houston
+      caption: Siegerehrung
