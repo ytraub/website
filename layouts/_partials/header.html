@@ -5,7 +5,7 @@
     <div class="logo-container">
         <a class="no-dflt" href="/">
             {{ with resources.Get "img/logo-no-bg.png" }}
-            <img class="logo" src="{{ .RelPermalink }}" alt="mindfactory logo">
+            <img class="logo" src="{{ .RelPermalink | relURL }}" alt="mindfactory logo">
             {{ end }}
         </a>
 

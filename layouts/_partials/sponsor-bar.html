@@ -5,7 +5,7 @@
         {{ range seq 0 3 }}
         {{ range $sponsors }}
         <div class="sponsor-item">
-            <img src="{{ .RelPermalink }}" alt="{{ .Name }}">
+            <img src="{{ .RelPermalink | relURL }}" alt="{{ .Name }}">
         </div>
         {{ end }}
         {{ end }}

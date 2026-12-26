@@ -1,4 +1,6 @@
-baseURL = 'https://example.org/'
+baseURL = "https://ytraub.github.io/website/"
+relativeURLs = false
+
 locale = 'en-us'
 title = 'Team mindfactory'
 

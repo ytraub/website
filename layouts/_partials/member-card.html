@@ -1,7 +1,7 @@
 <div class="member-card">
     <div class="member-image">
         {{ with .image }}
-        <img src="{{ . }}" alt="{{ $.name }}">
+        <img src="{{ . | relURL }}" alt="{{ $.name }}">
         {{ end }}
     </div>
 
