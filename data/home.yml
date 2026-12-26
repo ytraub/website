@@ -1,7 +1,7 @@
 hero:
   title: Team mindfactory
   subtitle: Here we need a very interesting subtitle I think
-  background: /images/uploads/2026-05-02_14-57-26.jpg
+  background: images/uploads/2026-05-02_14-57-26.jpg
   button_text: Learn More
   button_url: '#competition'
 competition:
