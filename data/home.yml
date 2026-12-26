@@ -16,28 +16,15 @@ competition:
       label: Events
   categories:
     - title: Robot Game
-      description: |-
-        Jedes Team tritt in drei Vorrunden zum Robot-Game an.
-        Bei jedem Match hat das Team die Chance, möglichst viele
-        Punkte zu sammeln. Kein Match steht mit dem vorherigen
-        in Zusammenhang – es zählt nur das Match mit der höchsten
-        Punktzahl. Das Team mit der höchsten Punktzahl erhält
-        automatisch 50 Wertungspunkte.
+      description: Jedes Team absolviert drei offizielle Robot-Game-Matches. Dabei hat es pro Match 2 Minuten und 30 Sekunden Zeit, mit seinem selbst gebauten und programmierten Roboter möglichst viele Aufgaben auf dem Spielfeld selbstständig zu lösen und Punkte zu sammeln. Die drei Matches sind unabhängig voneinander, für die Wertung zählt das beste erzielte Ergebnis. Bei Punktegleichstand werden die weiteren Match-Ergebnisse zum Vergleich herangezogen. Die erreichte Punktzahl fliesst in die Gesamtwertung des Wettbewerbs ein.
       image: /images/uploads/2026-05-01_14-42-21.jpg
       imageRight: true
-    - title: Research
-      description: |-
-        Der FLL Pokal für die Beste Forschung wird dem FLL Team
-        verliehen, welches durch qualitativ hochwertige Forschung,
-        innovative Lösungen und eine kreative Präsentation das
-        tiefste Verständnis der verschiedenen Fachrichtungen zeigt.
+    - title: Forschung
+      description: Jedes Team beschäftigt sich mit einem selbst gewählten Problem, das zum aktuellen Saisonthema passt. Ziel ist es, eine innovative Lösung zu entwickeln, die das Problem verbessert oder löst. Dazu recherchiert das Team, sammelt Informationen, entwickelt Ideen und arbeitet einen eigenen Lösungsvorschlag aus. Am Wettbewerb präsentiert das Team sein Projekt den Juror:innen und erklärt dabei das Problem, die entwickelte Lösung sowie den Entwicklungsprozess.
       image: /images/uploads/2026-05-02_14-57-23.jpg
       imageRight: false
-    - title: Teamwork
-      description: |-
-        Teamwork ist für den Erfolg von FLL unabdingbar und stellt
-        eine Hauptvoraussetzung in jedem Team dar. Vertrauen, Leistungsbereitschaft und Begeisterung, Fähigkeit zur Problemlösung, Verständnis und Respekt für andere,
-        Teaminteraktion und Gruppendynamik
+    - title: Grundwerte
+      description: Die Grundwerte begleiten das Team während des gesamten Wettbewerbs. Dabei stehen Zusammenarbeit, gegenseitiger Respekt, Inklusion, Entdeckung und Innovation im Mittelpunkt. Die Teams zeigen, wie sie gemeinsam Herausforderungen meistern, eigene Ideen entwickeln und andere respektvoll behandeln. Am Wettbewerbstag wird beobachtet, wie diese Werte bei der Zusammenarbeit und bei der Präsentation des Forschungsprojekts sichtbar werden.
       image: /images/uploads/2026-05-01_08-37-18.jpg
       imageRight: true
 team:
